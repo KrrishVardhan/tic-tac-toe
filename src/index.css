@@ -1,0 +1,112 @@
+:root {
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #111111;
+  background: #f4f4f4;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #f4f4f4;
+  color: #111111;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+#root {
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+
+.app-shell {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.game-card {
+  width: fit-content;
+  border: 1px solid #c8c8c8;
+  background: #ffffff;
+  padding: 24px;
+}
+
+.eyebrow {
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  font-size: 0.78rem;
+  color: #4f4f4f;
+  margin-bottom: 16px;
+}
+
+.status {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.board-row {
+  display: flex;
+}
+
+.square {
+  width: 96px;
+  height: 96px;
+  border: 1px solid #2a2a2a;
+  margin: 0;
+  margin-right: -1px;
+  margin-top: -1px;
+  background: #f8f8f8;
+  color: #111111;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.square:hover {
+  background: #eeeeee;
+}
+
+.square:focus-visible {
+  outline: 2px solid #111111;
+  outline-offset: 2px;
+}
+
+@media (max-width: 520px) {
+  .game-card {
+    padding: 16px;
+  }
+
+  .square {
+    width: 84px;
+    height: 84px;
+  }
+}
